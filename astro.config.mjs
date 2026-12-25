@@ -29,6 +29,7 @@ export default defineConfig({
       editLink: {
         baseUrl: "https://github.com/calendrop-app/calendrop-app.github.io/edit/main/",
       },
+      components: { Head: "./src/components/Head.astro" },
       customCss: ["./src/styles/fonts.css", "./src/styles/starlight.css"],
       sidebar: [
         {
@@ -58,6 +59,7 @@ export default defineConfig({
           items: [
             { label: "Privacy Policy", slug: "privacy" },
             { label: "Terms of Service", slug: "terms" },
+            { label: "Website privacy", slug: "website-privacy" },
           ],
         },
       ],

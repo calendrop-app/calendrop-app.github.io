@@ -1,6 +1,7 @@
 ---
 import "../styles/fonts.css";
 import "../styles/landing.css";
+import Analytics from "../components/Analytics.astro";
 import { history } from "../lib/history";
 
 const { download } = history;
@@ -43,6 +44,7 @@ const features = [
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <Analytics />
     <!-- Proves ownership of the site to Google Search Console, which Google
          Cloud's OAuth branding checks; removing it revokes the verification. -->
     <meta name="google-site-verification" content="i2sFSFS0B4hcRtWHy0InctcghBJRivmVDSRZzZTH9mA" />
@@ -248,7 +250,7 @@ const features = [
             backend.
           </li>
           <li>
-            <strong>No tracking.</strong> No analytics, telemetry or ads, and nothing is sold or shared.
+            <strong>No tracking in the app.</strong> No analytics, telemetry or ads, and nothing is sold or shared.
           </li>
           <li>
             <strong>Tokens stay put.</strong> Sign-in tokens live only in the Keychain of the Mac that signed in.
@@ -271,6 +273,7 @@ const features = [
         <a href={`${repository}/issues`}>Report a problem</a>
         <a href="/privacy/">Privacy Policy</a>
         <a href="/terms/">Terms of Service</a>
+        <a href="/website-privacy/">Website privacy</a>
       </nav>
       <p class="footer-legal">
         Calendrop is MIT licensed. The Calendrop name and logo may be used under the <a

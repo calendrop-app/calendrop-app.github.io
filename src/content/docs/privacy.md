@@ -4,9 +4,11 @@ description: How Calendrop handles your Google Calendar data.
 editUrl: false
 ---
 
-<p class="legal-dates">Last updated: 2026-10-16</p>
+<p class="legal-dates">Last updated: 2026-12-25</p>
 
 Calendrop is a macOS app that reminds you of your Google Calendar meetings.
+This policy is about the app. What this website measures about your visit is
+described in [Website privacy](/website-privacy/).
 
 ## Data Calendrop accesses
 

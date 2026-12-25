@@ -28,11 +28,14 @@ src/
 │   ├── index.astro            # landing page
 │   └── docs/releases.astro    # release history, built from src/data/releases.json
 ├── components/
-│   └── LatestDownload.astro   # the download of the newest release, for the install page
+│   ├── LatestDownload.astro   # the download of the newest release, for the install page
+│   ├── Analytics.astro        # the Google Tag Manager tag, in production builds only
+│   └── Head.astro             # Starlight's head with that tag added
 ├── content/docs/
 │   ├── docs/                  # the documentation, served under /docs/
-│   ├── privacy.md             # /privacy/
-│   └── terms.md               # /terms/
+│   ├── privacy.md             # /privacy/, about the app
+│   ├── terms.md               # /terms/
+│   └── website-privacy.md     # /website-privacy/, what this website measures
 ├── lib/
 │   ├── history.ts             # loads src/data/releases.json
 │   └── releases.ts            # renders the release notes
@@ -59,6 +62,8 @@ Calendrop's release can run the deploy workflow (`workflow_dispatch`) once its z
 ## The legal pages
 
 `/privacy/` and `/terms/` are the URLs registered on Google Cloud's OAuth consent screen, so they must not move. When the Privacy Policy or the Terms change, update the "Last updated" date at the top of the page. The Privacy Policy must keep naming the exact Google scopes Calendrop requests and the Limited Use statement; change it in the same breath as any change to what Calendrop reads or stores.
+
+The Privacy Policy is about the app, which has no analytics. The website does measure visits, and `/website-privacy/` says what and how to refuse; keep it true to what the Google Tag Manager container loads.
 
 ## Writing the documentation
 
