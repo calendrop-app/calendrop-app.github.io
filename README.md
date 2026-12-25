@@ -1,6 +1,6 @@
 # Calendrop Site
 
-The landing page, the user documentation and the legal pages for [Calendrop](https://github.com/calendrop-app/Calendrop), published at [calendrop-app.github.io](https://calendrop-app.github.io).
+The landing page, the user documentation and the legal pages for [Calendrop](https://github.com/calendrop-app/Calendrop), published at [calendrop.lambdalisue.com](https://calendrop.lambdalisue.com).
 
 ## Tech stack
 
