@@ -3,7 +3,7 @@ import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
 import { satteri } from "@astrojs/markdown-satteri";
 
-const site = "https://calendrop-app.github.io";
+const site = "https://calendrop.lambdalisue.com";
 
 export default defineConfig({
   site,
